@@ -1,0 +1,6 @@
+{
+  "name": "ImageAnalyzer",
+  "description": "Forensic image investigation studio for cropping, layering, metadata inspection, error level analysis, and reverse-engineering visual clues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
